@@ -23,17 +23,17 @@
 
 ## 界面截图
 
-| 中草药系统_screenshot_0 | 中草药系统_screenshot_0 | 中草药系统_screenshot_0 |
+| 界面截图 01 | 界面截图 02 | 界面截图 03 |
 | :---: | :---: | :---: |
-| ![中草药系统_screenshot_0](screenshots/01.jpg) | ![中草药系统_screenshot_0](screenshots/02.jpg) | ![中草药系统_screenshot_0](screenshots/03.jpg) |
+| ![界面截图 01](screenshots/01.jpg) | ![界面截图 02](screenshots/02.jpg) | ![界面截图 03](screenshots/03.jpg) |
 
-| 中草药系统_screenshot_0 | 中草药系统_screenshot_0 | 中草药系统_screenshot_0 |
+| 界面截图 04 | 界面截图 05 | 界面截图 06 |
 | :---: | :---: | :---: |
-| ![中草药系统_screenshot_0](screenshots/04.jpg) | ![中草药系统_screenshot_0](screenshots/05.jpg) | ![中草药系统_screenshot_0](screenshots/06.jpg) |
+| ![界面截图 04](screenshots/04.jpg) | ![界面截图 05](screenshots/05.jpg) | ![界面截图 06](screenshots/06.jpg) |
 
-| 中草药系统_screenshot_0 | 中草药系统_screenshot_0 | 中草药系统_screenshot_1 |
+| 界面截图 07 | 界面截图 08 | 界面截图 09 |
 | :---: | :---: | :---: |
-| ![中草药系统_screenshot_0](screenshots/07.jpg) | ![中草药系统_screenshot_0](screenshots/08.jpg) | ![中草药系统_screenshot_1](screenshots/09.jpg) |
+| ![界面截图 07](screenshots/07.jpg) | ![界面截图 08](screenshots/08.jpg) | ![界面截图 09](screenshots/09.jpg) |
 
 ## 目录结构
 
@@ -41,15 +41,15 @@
 26bishe-2603-ji-yu-springboot-vue-de-zhong-cao-yao-guan-li/
 ├── README.md                # 项目说明文档
 └── screenshots/             # 系统运行截图（9 张）
-    ├── 01.jpg               # 中草药系统_screenshot_0
-    ├── 02.jpg               # 中草药系统_screenshot_0
-    ├── 03.jpg               # 中草药系统_screenshot_0
-    ├── 04.jpg               # 中草药系统_screenshot_0
-    ├── 05.jpg               # 中草药系统_screenshot_0
-    ├── 06.jpg               # 中草药系统_screenshot_0
-    ├── 07.jpg               # 中草药系统_screenshot_0
-    ├── 08.jpg               # 中草药系统_screenshot_0
-    └── 09.jpg               # 中草药系统_screenshot_1
+    ├── 01.jpg               # 界面截图 01
+    ├── 02.jpg               # 界面截图 02
+    ├── 03.jpg               # 界面截图 03
+    ├── 04.jpg               # 界面截图 04
+    ├── 05.jpg               # 界面截图 05
+    ├── 06.jpg               # 界面截图 06
+    ├── 07.jpg               # 界面截图 07
+    ├── 08.jpg               # 界面截图 08
+    └── 09.jpg               # 界面截图 09
 ```
 
 ## 联系与咨询
